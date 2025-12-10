@@ -3,13 +3,12 @@ name = "deepfake-detector"
 version = "0.1.0"
 description = "A deepfake detector project"
 authors = [
-    {name = "copilot-swe-agent[bot]",email = "198982749+Copilot@users.noreply.github.com"}
+    {name = "copilot-swe-agent[bot]", email = "198982749+Copilot@users.noreply.github.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
 ]
-
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
