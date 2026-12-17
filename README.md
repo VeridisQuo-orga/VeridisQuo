@@ -170,8 +170,7 @@ graph LR
 <td width="60%" valign="top">
 
 ### Infrastructure
-We trained the model on an **RTX 3090** (with CUDA) for approximately **4 hours**.
-We used the GPU provider <a href="https://vast.ai/" target="_blank">vast.ai</a>
+We trained the model on an **RTX 3090** (with CUDA) for approximately **4 hours**, using the GPU provider <a href="https://vast.ai/" target="_blank">vast.ai</a>
 
 The training file is located in the `training/trainer.py` module
 
